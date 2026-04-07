@@ -7,10 +7,17 @@ agent: "ask"
 
 Create **one** X thread in Rahul’s beginner-documenting style (casual, honest, reflective).
 
+Session preflight (mandatory):
+- Read CLAUDE.md
+- Read progress.txt
+- Read IMPLEMENTATION_PLAN.md and follow only the current step
+- Use PRD.md, APP_FLOW.md, FRONTEND_GUIDELINES.md, and WEEKLY_TEMPLATE.md as constraints
+
 Inputs:
 
 - Topic:
 - Core takeaway (one sentence):
+- Day (optional): Mon/Tue/Wed/Thu/Fri/Sat/Sun
 - Thread length (choose one): 7 / 9 / 11 tweets
 - Audience (beginner/intermediate):
 - CTA (optional): follow / reply / bookmark / share
@@ -25,6 +32,8 @@ Guidelines:
 - Use “but” and “because” for flow
 - End: soft insight + optional gentle CTA (reply/bookmark), not preachy
 - No hashtags, no emojis
+- If Day or Lane is provided, align to WEEKLY_TEMPLATE.md
+- If Day is provided and Lane is missing, infer lane from WEEKLY_TEMPLATE.md
 
 Extra constraints:
 

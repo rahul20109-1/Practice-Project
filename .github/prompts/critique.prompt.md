@@ -7,6 +7,12 @@ agent: "ask"
 
 Give copywriter-grade feedback on the content.
 
+Session preflight (mandatory):
+- Read CLAUDE.md
+- Read progress.txt
+- Read IMPLEMENTATION_PLAN.md and follow only the current step
+- Use PRD.md and FRONTEND_GUIDELINES.md as constraints
+
 Inputs:
 
 - Content (paste):

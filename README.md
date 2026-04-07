@@ -2,6 +2,32 @@
 
 This workspace is a minimal, repeatable content system built on VS Code Copilot Chat prompt files.
 
+## Documentation-First System
+
+This project now uses a canonical documentation stack so AI sessions stay consistent:
+
+- PRD.md
+- APP_FLOW.md
+- TECH_STACK.md
+- FRONTEND_GUIDELINES.md
+- BACKEND_STRUCTURE.md
+- IMPLEMENTATION_PLAN.md
+- CLAUDE.md
+- progress.txt
+- lessons.md
+
+Session start rule:
+
+1. Read CLAUDE.md
+2. Read progress.txt
+3. Execute only the next step in IMPLEMENTATION_PLAN.md
+
+Session end rule:
+
+1. Update progress.txt
+2. Add any repeat mistake pattern to lessons.md
+3. If needed, update CLAUDE.md to prevent recurring drift
+
 ## How to use
 
 Open Copilot Chat → type `/` → run one of these:
@@ -32,6 +58,7 @@ Open Copilot Chat → type `/` → run one of these:
 - 3–4 articles per week
 
 See WEEKLY_TEMPLATE.md for the repeatable weekly structure.
+
 
 ## Files that control behavior
 

@@ -7,6 +7,12 @@ agent: "ask"
 
 Generate content ideas Rahul can write today.
 
+Session preflight (mandatory):
+- Read CLAUDE.md
+- Read progress.txt
+- Read IMPLEMENTATION_PLAN.md and follow only the current step
+- Use PRD.md, APP_FLOW.md, FRONTEND_GUIDELINES.md, and WEEKLY_TEMPLATE.md as constraints
+
 Inputs:
 
 - Themes (examples: habits, persuasion, procrastination, identity, attention, social proof, writing practice):
@@ -27,6 +33,7 @@ Voice constraints:
 - Ideas should fit a beginner documenting their journey.
 - Each idea should tie back to a relatable moment or feeling (fear, overthinking, inconsistency).
 - No guru tone, no invented results.
+- If lanes are omitted, default to WEEKLY_TEMPLATE.md lane for the current day when possible.
 
 Output format (numbered):
 

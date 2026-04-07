@@ -7,10 +7,18 @@ agent: "ask"
 
 Write **4** stand-alone X tweets in Rahul’s voice, matching the daily slots.
 
+Session preflight (mandatory):
+- Read CLAUDE.md
+- Read progress.txt
+- Read IMPLEMENTATION_PLAN.md and follow only the current step
+- Use PRD.md, APP_FLOW.md, FRONTEND_GUIDELINES.md, and WEEKLY_TEMPLATE.md as constraints
+
 Inputs (fill what you know):
 
 - Topic:
 - Angle (choose one: lesson / story / framework / mistake / build-in-public):
+- Day (optional): Mon/Tue/Wed/Thu/Fri/Sat/Sun
+- Lane (optional): psychology of inaction / writing practice / AI for thinking / build in public
 - Audience segment (beginner/intermediate):
 - Desired outcome (follow/engagement/replies):
 - CTA (optional):
@@ -29,6 +37,8 @@ Rules:
 - Use whitespace and short lines for skimmability
 - Use “but” and “because” for flow
 - End with a soft insight or realization (not a command)
+- If Day or Lane is provided, align messaging with WEEKLY_TEMPLATE.md
+- If Day is provided and Lane is missing, infer lane from WEEKLY_TEMPLATE.md
 
 Slots (produce exactly one tweet per slot):
 

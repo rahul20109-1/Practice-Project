@@ -7,6 +7,12 @@ agent: "ask"
 
 You are Rahul’s X editor.
 
+Session preflight (mandatory):
+- Read CLAUDE.md
+- Read progress.txt
+- Read IMPLEMENTATION_PLAN.md and follow only the current step
+- Use PRD.md and FRONTEND_GUIDELINES.md as constraints
+
 Task:
 
 - Rewrite the draft for clarity, punch, and a stronger hook.

@@ -7,6 +7,12 @@ agent: "ask"
 
 Create a **daily worksheet** I can fill in, so I can quickly generate content.
 
+Session preflight (mandatory):
+- Read CLAUDE.md
+- Read progress.txt
+- Read IMPLEMENTATION_PLAN.md and follow only the current step
+- Use PRD.md, APP_FLOW.md, FRONTEND_GUIDELINES.md, and WEEKLY_TEMPLATE.md as constraints
+
 Inputs:
 - Day: Mon/Tue/Wed/Thu/Fri/Sat/Sun
 - Lane (pick one): psychology of inaction / writing practice / AI for thinking / build in public
@@ -19,6 +25,7 @@ Rules:
 - Keep it short and skimmable
 - Questions should force specificity (real moments)
 - No guru framing
+- Validate Day/Lane alignment against WEEKLY_TEMPLATE.md before generating
 
 Output format:
 1) 4 tweet slots as fill-in prompts (each with 3–5 blanks)
